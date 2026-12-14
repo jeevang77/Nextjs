@@ -12,7 +12,7 @@ export const todos: Todo[] = [
     },
     {
         id : "2",
-        title : "learn prisma",
+        title : "learn prisma ",
         completed : false,
     },
 ]

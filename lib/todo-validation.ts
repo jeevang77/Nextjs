@@ -12,7 +12,7 @@ export const updatetodoschema = z.object({
     (data) => 
         data.title !== undefined || data.completed !== undefined,
     {
-        message: "title is requried"
+        message: "title is requried "
     }
     
 )
